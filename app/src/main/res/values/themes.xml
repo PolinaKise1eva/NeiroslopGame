@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.AiClicker" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#090D12</item>
+        <item name="android:navigationBarColor">#090D12</item>
+    </style>
+</resources>
